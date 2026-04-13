@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "XPath Inspector",
+  "version": "1",
+  "version_name": "v1",
+  "description": "Evaluate XPath expressions, inspect matched nodes, and highlight results on the page.",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "XPath Inspector"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

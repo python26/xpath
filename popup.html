@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>XPath Inspector</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <h1>XPath Inspector</h1>
+          <p class="app__subhead">点击执行后显示结果，点击结果可定位页面节点。</p>
+        </div>
+        <button id="clearButton" type="button">清除高亮</button>
+      </header>
+
+      <section class="workspace">
+        <div class="pane pane--input">
+          <label for="xpathInput">XPath</label>
+          <textarea id="xpathInput" spellcheck="false" placeholder='例如：//a | //*[@id="content"]'>//*[@id="content"]</textarea>
+          <div class="actions">
+            <span class="hint hint--inline">手动点击执行，`Ctrl + Enter` 可快速执行。</span>
+            <button id="runButton" type="button">执行</button>
+          </div>
+        </div>
+
+        <div class="pane pane--results">
+          <div class="results__top">
+            <div>
+              <strong id="resultCount">匹配 0 个节点</strong>
+              <span id="statusText">等待执行</span>
+            </div>
+            <span id="timingText" class="timing">0 ms</span>
+          </div>
+          <ol id="resultList" class="result-list"></ol>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
