@@ -4,7 +4,7 @@ XPath Inspector is a browser extension for checking and locating the XPath of el
 
 It helps you:
 
-- test XPath expressions directly on the current page
+- test XPath expressions directly on the current page.
 - inspect matched nodes
 - highlight matched elements visually
 - locate page elements more quickly during debugging or automation work
