@@ -1,6 +1,6 @@
 # XPath Inspector
 
-XPath Inspector is a browser extension for checking and locating the XPath of elements on a web page.
+XPath Inspector is a browser extension for checking and locating the XPath of elements on a Web page.
 
 It helps you:
 
